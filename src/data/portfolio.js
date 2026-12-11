@@ -16,21 +16,21 @@ export const profile = {
   initials: 'NS',
   tagline: 'AI/ML Graduate | Python Developer | Generative AI Enthusiast',
   location: 'Hyderabad, Telangana, India',
-  status: 'Class of 2026 · Open to opportunities',
+  status: '2026 graduate · Open to opportunities',
   intro:
     'I’m a 2026 B.Tech graduate in Artificial Intelligence and Machine Learning who enjoys turning ideas into working software. I build with Python, LangChain and LangGraph, and I’m growing my skills in backend development, cloud and DevOps.',
   photo: '/nikhitha.jpg',
   photoAlt: 'Portrait of Nikhitha Sudhagani',
 
   // ── Links ──────────────────────────────────────────────
-  // TODO: add your professional email, e.g. 'nikhitha@example.com'
-  email: '',
-  // TODO: add your LinkedIn URL, e.g. 'https://www.linkedin.com/in/your-handle'
-  linkedin: '',
+
+  email: 'nikhithasudhagani12@gmail.com',
+  
+  linkedin: 'https://www.linkedin.com/in/nikhitha-sudhagani-99283a332/',
   github: 'https://github.com/nikkhitha12',
   githubUsername: 'nikkhitha12',
-  // TODO: put your resume at public/resume.pdf, then set this to '/resume.pdf'
-  resume: '',
+  
+
 };
 
 export const about = {
@@ -75,6 +75,7 @@ export const skillGroups = [
   { title: 'Developer Tools', icon: 'wrench', skills: ['Git', 'GitHub', 'VS Code'] },
 ];
 
+
 export const projects = [
   {
     name: 'QueryMind – AI Text-to-SQL',
@@ -87,20 +88,12 @@ export const projects = [
     demo: 'https://query-mind-ai-text-to-sql.vercel.app/',
   },
   {
-    name: 'Student Management System',
-    description:
-      'A student management application supporting student registration and management, database integration and containerized deployment.',
-    tech: ['Python', 'Flask', 'PostgreSQL', 'Docker', 'Kubernetes'],
-    github: '', // TODO: add GitHub repository URL
-    demo: '', // TODO: add live demo URL (optional)
-  },
-  {
     name: 'AI-Powered DevOps Assistant',
     description:
       'An AI-powered assistant project focused on integrating AI capabilities with DevOps workflows.',
-    tech: ['Python', 'FastAPI', 'AI integration', 'DevOps concepts'],
-    github: '', // TODO: add GitHub repository URL
-    demo: '', // TODO: add live demo URL (optional)
+    tech: ['Python', 'FastAPI', 'AI Integration', 'DevOps Concepts'],
+    github: '',
+    demo: '',
   },
 ];
 
@@ -121,7 +114,10 @@ export const education = [
  * `link` is optional (credential / verification URL).
  */
 export const certifications = [
-  { placeholder: true, name: 'Certification name', issuer: 'Issuing organization', date: 'Month Year', link: '' },
-  { placeholder: true, name: 'Certification name', issuer: 'Issuing organization', date: 'Month Year', link: '' },
-  { placeholder: true, name: 'Certification name', issuer: 'Issuing organization', date: 'Month Year', link: '' },
-];
+  {name: 'Programming in java', issuer: 'NPTEL' },
+  {name: 'sql', issuer: 'HackerRank' },
+  { name: 'Python programm', issuer: 'coursera' },
+  {  name: 'Introduction to cloud computing', issuer: 'IBM -coursera'}
+]
+;
+

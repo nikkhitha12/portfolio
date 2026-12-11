@@ -42,14 +42,16 @@ export default function ProjectCard({ project }) {
               <GitHubIcon width={16} height={16} /> GitHub
             </a>
           ) : (
-            <Placeholder inline>GitHub URL</Placeholder>
+           null 
           )}
           {demo ? (
             <a href={demo} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-sm" aria-label={`${name} live demo (opens in a new tab)`}>
               <ExternalIcon width={16} height={16} /> Live Demo
             </a>
           ) : (
-            <Placeholder inline>Live demo URL (optional)</Placeholder>
+            null
+          
+            
           )}
         </div>
       </div>

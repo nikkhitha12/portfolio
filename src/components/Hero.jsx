@@ -26,13 +26,7 @@ export default function Hero() {
             <a href="#projects" className="btn btn-primary">
               View My Projects <ArrowRightIcon width={18} height={18} />
             </a>
-            {profile.resume ? (
-              <a href={profile.resume} className="btn btn-ghost" download>
-                <DownloadIcon width={18} height={18} /> Download Resume
-              </a>
-            ) : (
-              <Placeholder inline>Resume: add public/resume.pdf</Placeholder>
-            )}
+
             <a href="#contact" className="btn btn-ghost">
               <MailIcon width={18} height={18} /> Contact Me
             </a>
@@ -69,7 +63,7 @@ export default function Hero() {
             </div>
             <div className="portrait-badge glass">
               <span className="badge-label">Focus</span>
-              <span className="badge-value">Python · GenAI · Backend</span>
+              <span className="badge-value">Python Developer | Generative AI | AWS & Cloud Technologies</span>
             </div>
           </div>
         </div>
