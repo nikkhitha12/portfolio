@@ -72,13 +72,22 @@ npm run preview
 4. Click **Create repository**.
 
 ### 2. Push the code
+Install [Git for Windows](https://git-scm.com/download/win) if you don't have it. Then, in PowerShell inside the unzipped folder:
+
 ```powershell
 cd nikhitha-portfolio
-git remote add origin https://github.com/nikkhitha12/portfolio.git
+git init
+git config user.name "Your Name"
+git config user.email "you@example.com"   # the email on YOUR GitHub account
+git add .
+git commit -m "Initial portfolio"
 git branch -M main
+git remote add origin https://github.com/nikkhitha12/portfolio.git
 git push -u origin main
 ```
-(If Git asks you to sign in, a browser window opens — sign in to GitHub and approve.)
+When Git asks you to sign in, a browser window opens. Make sure you sign in to **your own** GitHub account.
+
+> On a shared computer: if Git pushes as someone else, open **Windows Credential Manager → Windows Credentials**, remove the `git:https://github.com` entry, and push again to be asked to sign in fresh.
 
 ### 3. Deploy on Vercel
 1. Go to https://vercel.com and choose **Continue with GitHub**.
